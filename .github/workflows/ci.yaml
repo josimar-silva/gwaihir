@@ -215,7 +215,7 @@ jobs:
           cache: true
 
       - name: 🔒 Run Gosec Security Scanner
-        uses: securego/gosec@06ff5647b3247d915b4c4cd0eae54428ea49a890 # master
+        uses: securego/gosec@69fbb8caa186ff4bf9b96fe4c9f580aef2bffa5e # master
         with:
           args: '-no-fail -fmt sarif -out results.sarif ./...'
 
